@@ -3,6 +3,7 @@
 > **Veri Madenciliğine Giriş** dersi proje ödevi  
 > Cleveland Heart Disease veri seti üzerinde GNB ve BBN modellerinin karşılaştırmalı analizi
 
+[▶️ Proje Sunum Videosunu İzle](https://www.youtube.com/watch?v=HpI0VleB20g)
 ---
 
 ## 📋 İçindekiler
