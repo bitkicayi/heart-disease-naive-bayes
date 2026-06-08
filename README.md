@@ -172,7 +172,7 @@ python main.py
 ```
 .
 ├── main.py                          # Ana uygulama kodu
-├── processed_cleveland.data         # Cleveland veri seti
+├── processed.cleveland.data         # Cleveland veri seti
 ├── gorsel_1_sinif_dagilimi.png      # Sınıf dağılımı grafiği
 ├── gorsel_2_ozellik_histogramlari.png
 ├── gorsel_3_korelasyon_matrisi.png
